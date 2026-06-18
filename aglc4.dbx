@@ -37,7 +37,36 @@
 
 
 % The following establishes all Fields which can occur in any Entry
-% \DeclareDatamodelFields[]{}
+% Minute detail is defined here - users can input gross detail and sourcemaps will refine it into the minute details required
+% \DeclareDatamodelFields[type=list, datatype=name]{}
+% \DeclareDatamodelFields[type=list, datatype=literal]{}
+\DeclareDatamodelFields[type=list, datatype=key]{
+	jurisdiction,
+	pinpointdesignation % section, paragraph, schedule, etc
+}
+\DeclareDatamodelFields[type=field, datatype=literal]{
+	pinpointnumber,
+	pinpoint % TODO: review if this is needed.
+}
+\DeclareDatamodelFields[type=field, datatype=literal, label=true]{
+	title,
+	shorttitle, % this is not referring to a convenient latex shorthand, but the actual short title to be referred to in the printed citation.
+	definition % where a definition is being cited.
+}
+% \DeclareDatamodelFields[type=field, datatype=range]{}
+% \DeclareDatamodelFields[type=field, datatype=integer]{}
+\DeclareDatamodelFields[type=field, datatype=date, skipout]{
+	date % creates the 'year' field
+}
+% \DeclareDatamodelFields[type=field, datatype=verbatim]{}
+% \DeclareDatamodelFields[type=field, datatype=uri]{}
+% \DeclareDatamodelFields[type=field, datatype=keyword]{}
+% \DeclareDatamodelFields[type=field, datatype=option]{}
+% \DeclareDatamodelFields[type=field, datatype=entrykey]{}
+% \DeclareDatamodelFields[type=field, datatype=code]{}
+% \DeclareDatamodelFields[type=field, format=xsv, datatype=entrykey]{}
+% \DeclareDatamodelFields[type=field, format=xsv, datatype=keyword]{}
+% \DeclareDatamodelFields[type=field, format=xsv, datatype=option]{}
 
 
 % The following maps Fields to Entrytypes, establishing which Fields are valid for which Entrytypes
@@ -45,6 +74,7 @@
 
 
 % The following applies Constraints on Entrytypes, either: placing restrictions on the value of a Field contained within an Entry of that Entrytype; requiring a Field or combination of Fields for an Entry of that Entrytype; or another arrangement of constraints
+% TODO: add constraint on jurisdiction field
 % \DeclareDatamodelConstraints[]{
 %	\constraint[]{}
 % }
