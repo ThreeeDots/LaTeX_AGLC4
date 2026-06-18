@@ -22,10 +22,10 @@ The documentation files consists of: `README.md` (this file) which contains lice
 
 ## Principal Files
 
-The principal (or substantive) files consists of nothing.
+The principal (or substantive) files consists of: `aglc4.dbx` which is a BibLaTeX database model file; and nothing else.
 
 # Installation
 
 # Version History
 
-18 June 2026		Version 0		Draft.
+18 June 2026 Version 0 Draft.

@@ -1,0 +1,50 @@
+%% aglc4.dbx
+%% Copyright (C) 2026 G. Nicholson
+%
+% This work may be distributed and/or modified under the conditions of the LaTeX Project Public License, either version 1.3 of this license or (at your option) any later version.
+%
+% The latest version of the lisence is [available online](http://www.latex-project.org/lppl.txt), and version 1.3 or later is part of all distributions of LaTeX version 2005/12/01 or later.
+%
+% This work has the LPPL maintenance status `maintained'. The Current Maintainer of this work is G. Nicholson (geordannik@gmail.com). Information on how to become the Current Maintainer if you believe this work is unmaintained is contained within the license.
+%
+% This work consists of all files listed in README.md
+
+
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesFile{aglc4.dbx}[2026-06-18 v0.0.1 BibLaTeX bibliography style for AGLC4]
+
+
+% AGLC4 is a comprehensive citation style - it does not tend to permit any other style of citation.
+% Therefore we need to remove the possibility of incompatible citation style use.
+% The following lines remove the current (default) datamodel
+\ResetDatamodelEntryfields
+\ResetDatamodelfields
+\ResetDatamodelEntrytypes
+\ResetDatamodelConstraints
+
+
+% The following lines will establish the types of Entry in a bibliography
+\DeclareDatamodelEntrytypes{
+	case,
+	statute,
+	bill,
+	subordinate,
+	gazette
+}
+
+% Re-enables the 'datacontainer' that already existed in the base BibLaTeX
+\DeclareDatamodelEntrytypes[skipout]{xdata}
+
+
+% The following establishes all Fields which can occur in any Entry
+% \DeclareDatamodelFields[]{}
+
+
+% The following maps Fields to Entrytypes, establishing which Fields are valid for which Entrytypes
+% \DeclareDatamodelEntryfields[]{}
+
+
+% The following applies Constraints on Entrytypes, either: placing restrictions on the value of a Field contained within an Entry of that Entrytype; requiring a Field or combination of Fields for an Entry of that Entrytype; or another arrangement of constraints
+% \DeclareDatamodelConstraints[]{
+%	\constraint[]{}
+% }
